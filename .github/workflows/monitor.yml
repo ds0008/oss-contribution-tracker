@@ -1,0 +1,44 @@
+name: Monitor OSS Contributions
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oss-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh live PR metrics and locks
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TRACK_USER: ds0008
+          TARGET_SUBMISSIONS: "150"
+          TARGET_MERGES: "100"
+        run: python scripts/update_progress.py
+
+      - name: Commit updated progress if changed
+        run: |
+          if git diff --quiet progress.json PROGRESS.md 2>/dev/null && [ -z "$(git ls-files --others --exclude-standard progress.json PROGRESS.md)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add progress.json PROGRESS.md
+          git commit -m "chore: update OSS contribution progress"
+          git push
