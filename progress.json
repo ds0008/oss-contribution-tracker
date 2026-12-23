@@ -1,40 +1,26 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-22T23:55:52Z",
+  "updated_at": "2026-12-23T05:27:29Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 26,
-    "merged": 23,
-    "pending_review": 3,
+    "merged": 24,
+    "pending_review": 2,
     "closed_without_merging": 0,
     "changes_requested": 0,
     "remaining_submissions": 124,
-    "remaining_merges": 77,
-    "merge_rate_pct": 88.5,
+    "remaining_merges": 76,
+    "merge_rate_pct": 92.3,
     "unique_repositories": 15
   },
   "locked_repos": [
-    "podiom/podiom",
     "study8677/repobrain",
     "tt-a1i/archify"
   ],
   "open_prs": [
-    {
-      "repo": "Podiom/Podiom",
-      "number": 609,
-      "title": "fix(onboard): support EDITOR values with arguments",
-      "url": "https://github.com/Podiom/Podiom/pull/609",
-      "updated_at": "2026-12-22T04:47:33Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 0,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
     {
       "repo": "study8677/repobrain",
       "number": 337,
@@ -53,7 +39,7 @@
       "number": 2097,
       "title": "test(preview): synchronize stop-drain test with signal files",
       "url": "https://github.com/tt-a1i/archify/pull/2097",
-      "updated_at": "2026-12-22T15:32:46Z",
+      "updated_at": "2026-12-23T03:27:16Z",
       "mergeable": true,
       "mergeable_state": "behind",
       "total_checks": 30,
