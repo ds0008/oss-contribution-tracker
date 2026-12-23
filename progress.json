@@ -1,39 +1,25 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-23T19:29:34Z",
+  "updated_at": "2026-12-23T23:50:42Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 27,
-    "merged": 25,
-    "pending_review": 2,
+    "merged": 26,
+    "pending_review": 1,
     "closed_without_merging": 0,
     "changes_requested": 0,
     "remaining_submissions": 123,
-    "remaining_merges": 75,
-    "merge_rate_pct": 92.6,
+    "remaining_merges": 74,
+    "merge_rate_pct": 96.3,
     "unique_repositories": 16
   },
   "locked_repos": [
-    "krshs90/rattle-guard",
     "tt-a1i/archify"
   ],
   "open_prs": [
-    {
-      "repo": "Krshs90/rattle-guard",
-      "number": 12,
-      "title": "feat(scanner): scan .bazelrc and *.bazelrc files for RG003 flags",
-      "url": "https://github.com/Krshs90/rattle-guard/pull/12",
-      "updated_at": "2026-12-23T18:05:08Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 0,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
     {
       "repo": "tt-a1i/archify",
       "number": 2097,
