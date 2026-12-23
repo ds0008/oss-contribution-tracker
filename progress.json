@@ -1,6 +1,6 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-23T05:27:29Z",
+  "updated_at": "2026-12-23T12:37:20Z",
   "targets": {
     "submissions": 150,
     "merges": 100
@@ -27,8 +27,8 @@
       "title": "fix(examples): distinguish literal unknown repo id from missing metadata",
       "url": "https://github.com/study8677/repobrain/pull/337",
       "updated_at": "2026-12-22T14:33:10Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
+      "mergeable": true,
+      "mergeable_state": "unstable",
       "total_checks": 0,
       "failed_checks": [],
       "pending_checks": 0,
