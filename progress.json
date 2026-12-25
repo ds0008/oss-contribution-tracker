@@ -1,25 +1,39 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-24T12:43:54Z",
+  "updated_at": "2026-12-25T19:13:55Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 28,
+    "total_submitted": 29,
     "merged": 27,
-    "pending_review": 1,
+    "pending_review": 2,
     "closed_without_merging": 0,
     "changes_requested": 0,
-    "remaining_submissions": 122,
+    "remaining_submissions": 121,
     "remaining_merges": 73,
-    "merge_rate_pct": 96.4,
-    "unique_repositories": 17
+    "merge_rate_pct": 93.1,
+    "unique_repositories": 18
   },
   "locked_repos": [
+    "sudheervallandas/predict-then-compile",
     "tt-a1i/archify"
   ],
   "open_prs": [
+    {
+      "repo": "sudheervallandas/predict-then-compile",
+      "number": 65,
+      "title": "fix(validation): report ValueError for unhashable policy fields (#64)",
+      "url": "https://github.com/sudheervallandas/predict-then-compile/pull/65",
+      "updated_at": "2026-12-25T17:00:06Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 6,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
     {
       "repo": "tt-a1i/archify",
       "number": 2097,
