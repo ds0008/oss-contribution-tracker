@@ -1,6 +1,6 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-26T05:01:58Z",
+  "updated_at": "2026-12-26T11:52:41Z",
   "targets": {
     "submissions": 150,
     "merges": 100
@@ -26,9 +26,9 @@
       "number": 65,
       "title": "fix(validation): report ValueError for unhashable policy fields (#64)",
       "url": "https://github.com/sudheervallandas/predict-then-compile/pull/65",
-      "updated_at": "2026-12-25T22:51:37Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
+      "updated_at": "2026-12-26T08:44:01Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
       "total_checks": 6,
       "failed_checks": [],
       "pending_checks": 0,
