@@ -1,6 +1,6 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-27T00:59:27Z",
+  "updated_at": "2026-12-27T14:44:29Z",
   "targets": {
     "submissions": 150,
     "merges": 100
@@ -40,8 +40,8 @@
       "title": "test(preview): synchronize stop-drain test with signal files",
       "url": "https://github.com/tt-a1i/archify/pull/2097",
       "updated_at": "2026-12-23T03:27:16Z",
-      "mergeable": true,
-      "mergeable_state": "behind",
+      "mergeable": null,
+      "mergeable_state": "unknown",
       "total_checks": 30,
       "failed_checks": [],
       "pending_checks": 0,
