@@ -1,7 +1,7 @@
 # Open-Source Contribution Progress
 
 Tracked account: [ds0008](https://github.com/ds0008)
-Updated: `2026-12-27T14:44:29Z`
+Updated: `2026-12-27T19:28:45Z`
 
 ## Summary
 
@@ -21,8 +21,8 @@ Updated: `2026-12-27T14:44:29Z`
 
 | Pull Request | Mergeable | CI | Changes Requested |
 | --- | --- | --- | --- |
-| [sudheervallandas/predict-then-compile#65](https://github.com/sudheervallandas/predict-then-compile/pull/65) | True (clean) | pass (6) | none |
-| [tt-a1i/archify#2097](https://github.com/tt-a1i/archify/pull/2097) | None (unknown) | pass (30) | none |
+| [sudheervallandas/predict-then-compile#65](https://github.com/sudheervallandas/predict-then-compile/pull/65) | False (dirty) | pass (6) | none |
+| [tt-a1i/archify#2097](https://github.com/tt-a1i/archify/pull/2097) | True (behind) | pass (30) | none |
 
 ### Locked Repositories (skip for new contributions)
 
@@ -31,4 +31,4 @@ Updated: `2026-12-27T14:44:29Z`
 
 ## Actionable Alerts
 
-No failing CI checks, merge conflicts, or requested changes.
+- Merge conflict on [sudheervallandas/predict-then-compile#65](https://github.com/sudheervallandas/predict-then-compile/pull/65)
