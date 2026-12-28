@@ -1,30 +1,32 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-28T12:11:28Z",
+  "updated_at": "2026-12-28T22:53:08Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 40,
-    "merged": 30,
-    "pending_review": 9,
+    "total_submitted": 61,
+    "merged": 47,
+    "pending_review": 13,
     "closed_without_merging": 1,
     "changes_requested": 0,
-    "remaining_submissions": 110,
-    "remaining_merges": 70,
-    "merge_rate_pct": 75.0,
-    "unique_repositories": 27
+    "remaining_submissions": 89,
+    "remaining_merges": 53,
+    "merge_rate_pct": 77.0,
+    "unique_repositories": 37
   },
   "locked_repos": [
+    "aat19-06/evalforge",
+    "diasso-dev/diasso-scan",
+    "govex-go/govex",
+    "jj-chain/jj-core",
     "krshs90/rattle-guard",
     "mertkayacs/jevalt",
-    "munawarhussain729/redgreen",
-    "phanindrasai27/trueline",
+    "priyanshu-byte-coder/contributor-magnet",
     "sudheervallandas/predict-then-compile",
     "tt-a1i/archify",
-    "vshulcz/deja-vu",
-    "wuisabel-gif/memwhale"
+    "under-research-labs/snagline"
   ],
   "open_prs": [
     {
@@ -41,13 +43,117 @@
       "changes_requested_by": []
     },
     {
-      "repo": "Munawarhussain729/redgreen",
-      "number": 42,
-      "title": "fix(report): escape line breaks and Markdown in finding fields (#36)",
-      "url": "https://github.com/Munawarhussain729/redgreen/pull/42",
-      "updated_at": "2026-12-28T12:02:03Z",
+      "repo": "Priyanshu-byte-coder/contributor-magnet",
+      "number": 36,
+      "title": "test: verify scaffold never overwrites without --force",
+      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/36",
+      "updated_at": "2026-12-28T14:33:23Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 4,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "Priyanshu-byte-coder/contributor-magnet",
+      "number": 38,
+      "title": "fix: validate audit --sample is an integer from 1 to 100",
+      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/38",
+      "updated_at": "2026-12-28T16:33:56Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 4,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "Priyanshu-byte-coder/contributor-magnet",
+      "number": 39,
+      "title": "test: cover all scan.mjs detectors, negatives, and --limit",
+      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/39",
+      "updated_at": "2026-12-28T17:02:32Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 4,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "Under-Research-Labs/SNAGLINE",
+      "number": 1310,
+      "title": "fix(security_evaluation): reject invalid policy and scoring_engine collaborators",
+      "url": "https://github.com/Under-Research-Labs/SNAGLINE/pull/1310",
+      "updated_at": "2026-12-28T14:18:08Z",
       "mergeable": true,
       "mergeable_state": "blocked",
+      "total_checks": 3,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "aat19-06/EvalForge",
+      "number": 39,
+      "title": "test: add cross-evaluator integration coverage (#12)",
+      "url": "https://github.com/aat19-06/EvalForge/pull/39",
+      "updated_at": "2026-12-28T20:35:16Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 5,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "diasso-dev/diasso-scan",
+      "number": 118,
+      "title": "feat(scanner): detect LangWatch observability SDK (#116)",
+      "url": "https://github.com/diasso-dev/diasso-scan/pull/118",
+      "updated_at": "2026-12-28T15:03:08Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 4,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "diasso-dev/diasso-scan",
+      "number": 119,
+      "title": "feat(scanner): detect Pydantic Logfire AI instrumentation (#115)",
+      "url": "https://github.com/diasso-dev/diasso-scan/pull/119",
+      "updated_at": "2026-12-28T19:04:12Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 4,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "govex-go/govex",
+      "number": 461,
+      "title": "fix(cli): align generated go.work Go version with user go.mod",
+      "url": "https://github.com/govex-go/govex/pull/461",
+      "updated_at": "2026-12-28T21:37:03Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "jj-chain/jj-core",
+      "number": 261,
+      "title": "picture/clicks.py: print usage on bad/missing args and report missing file",
+      "url": "https://github.com/jj-chain/jj-core/pull/261",
+      "updated_at": "2026-12-28T21:04:33Z",
+      "mergeable": true,
+      "mergeable_state": "behind",
       "total_checks": 0,
       "failed_checks": [],
       "pending_checks": 0,
@@ -67,24 +173,11 @@
       "changes_requested_by": []
     },
     {
-      "repo": "phanindrasai27/trueline",
-      "number": 87,
-      "title": "test(extract): add synthetic HTML export fixture under fixtures/html/ (#79)",
-      "url": "https://github.com/phanindrasai27/trueline/pull/87",
-      "updated_at": "2026-12-28T11:04:28Z",
-      "mergeable": true,
-      "mergeable_state": "clean",
-      "total_checks": 10,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
       "repo": "sudheervallandas/predict-then-compile",
       "number": 65,
       "title": "fix(validation): report ValueError for unhashable policy fields (#64)",
       "url": "https://github.com/sudheervallandas/predict-then-compile/pull/65",
-      "updated_at": "2026-12-28T05:19:02Z",
+      "updated_at": "2026-12-28T19:32:15Z",
       "mergeable": true,
       "mergeable_state": "unstable",
       "total_checks": 0,
@@ -104,53 +197,7 @@
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
-    },
-    {
-      "repo": "vshulcz/deja-vu",
-      "number": 7013,
-      "title": "fix(moved): read git log --name-only paths with -z (#7002)",
-      "url": "https://github.com/vshulcz/deja-vu/pull/7013",
-      "updated_at": "2026-12-28T10:32:14Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 0,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "wuisabel-gif/MemWhale",
-      "number": 988,
-      "title": "test(rho): bound handoff searches when every page has_more (#986)",
-      "url": "https://github.com/wuisabel-gif/MemWhale/pull/988",
-      "updated_at": "2026-12-28T08:06:43Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 10,
-      "failed_checks": [
-        "Rust dependency audit"
-      ],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "wuisabel-gif/MemWhale",
-      "number": 989,
-      "title": "test(rho): keep first result when a handoff ID repeats across pages (#983)",
-      "url": "https://github.com/wuisabel-gif/MemWhale/pull/989",
-      "updated_at": "2026-12-28T08:06:54Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 10,
-      "failed_checks": [
-        "Rust dependency audit"
-      ],
-      "pending_checks": 0,
-      "changes_requested_by": []
     }
   ],
-  "actionable_alerts": [
-    "CI failed on [wuisabel-gif/MemWhale#988](https://github.com/wuisabel-gif/MemWhale/pull/988): Rust dependency audit",
-    "CI failed on [wuisabel-gif/MemWhale#989](https://github.com/wuisabel-gif/MemWhale/pull/989): Rust dependency audit"
-  ]
+  "actionable_alerts": []
 }
