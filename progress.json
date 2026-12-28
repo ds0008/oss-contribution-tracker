@@ -1,35 +1,93 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-27T19:28:45Z",
+  "updated_at": "2026-12-28T12:11:28Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 29,
-    "merged": 27,
-    "pending_review": 2,
-    "closed_without_merging": 0,
+    "total_submitted": 40,
+    "merged": 30,
+    "pending_review": 9,
+    "closed_without_merging": 1,
     "changes_requested": 0,
-    "remaining_submissions": 121,
-    "remaining_merges": 73,
-    "merge_rate_pct": 93.1,
-    "unique_repositories": 18
+    "remaining_submissions": 110,
+    "remaining_merges": 70,
+    "merge_rate_pct": 75.0,
+    "unique_repositories": 27
   },
   "locked_repos": [
+    "krshs90/rattle-guard",
+    "mertkayacs/jevalt",
+    "munawarhussain729/redgreen",
+    "phanindrasai27/trueline",
     "sudheervallandas/predict-then-compile",
-    "tt-a1i/archify"
+    "tt-a1i/archify",
+    "vshulcz/deja-vu",
+    "wuisabel-gif/memwhale"
   ],
   "open_prs": [
+    {
+      "repo": "Krshs90/rattle-guard",
+      "number": 38,
+      "title": "feat(output): add RFC 4180 --format csv output (#14)",
+      "url": "https://github.com/Krshs90/rattle-guard/pull/38",
+      "updated_at": "2026-12-28T05:31:24Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 9,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "Munawarhussain729/redgreen",
+      "number": 42,
+      "title": "fix(report): escape line breaks and Markdown in finding fields (#36)",
+      "url": "https://github.com/Munawarhussain729/redgreen/pull/42",
+      "updated_at": "2026-12-28T12:02:03Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "mertkayacs/jevalt",
+      "number": 113,
+      "title": "fix(cli): reject ask requests missing state before loading model (#110)",
+      "url": "https://github.com/mertkayacs/jevalt/pull/113",
+      "updated_at": "2026-12-28T10:31:46Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 5,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "phanindrasai27/trueline",
+      "number": 87,
+      "title": "test(extract): add synthetic HTML export fixture under fixtures/html/ (#79)",
+      "url": "https://github.com/phanindrasai27/trueline/pull/87",
+      "updated_at": "2026-12-28T11:04:28Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 10,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
     {
       "repo": "sudheervallandas/predict-then-compile",
       "number": 65,
       "title": "fix(validation): report ValueError for unhashable policy fields (#64)",
       "url": "https://github.com/sudheervallandas/predict-then-compile/pull/65",
-      "updated_at": "2026-12-26T08:44:01Z",
-      "mergeable": false,
-      "mergeable_state": "dirty",
-      "total_checks": 6,
+      "updated_at": "2026-12-28T05:19:02Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 0,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -46,9 +104,53 @@
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
+    },
+    {
+      "repo": "vshulcz/deja-vu",
+      "number": 7013,
+      "title": "fix(moved): read git log --name-only paths with -z (#7002)",
+      "url": "https://github.com/vshulcz/deja-vu/pull/7013",
+      "updated_at": "2026-12-28T10:32:14Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "wuisabel-gif/MemWhale",
+      "number": 988,
+      "title": "test(rho): bound handoff searches when every page has_more (#986)",
+      "url": "https://github.com/wuisabel-gif/MemWhale/pull/988",
+      "updated_at": "2026-12-28T08:06:43Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 10,
+      "failed_checks": [
+        "Rust dependency audit"
+      ],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "wuisabel-gif/MemWhale",
+      "number": 989,
+      "title": "test(rho): keep first result when a handoff ID repeats across pages (#983)",
+      "url": "https://github.com/wuisabel-gif/MemWhale/pull/989",
+      "updated_at": "2026-12-28T08:06:54Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 10,
+      "failed_checks": [
+        "Rust dependency audit"
+      ],
+      "pending_checks": 0,
+      "changes_requested_by": []
     }
   ],
   "actionable_alerts": [
-    "Merge conflict on [sudheervallandas/predict-then-compile#65](https://github.com/sudheervallandas/predict-then-compile/pull/65)"
+    "CI failed on [wuisabel-gif/MemWhale#988](https://github.com/wuisabel-gif/MemWhale/pull/988): Rust dependency audit",
+    "CI failed on [wuisabel-gif/MemWhale#989](https://github.com/wuisabel-gif/MemWhale/pull/989): Rust dependency audit"
   ]
 }
