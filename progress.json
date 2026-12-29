@@ -1,44 +1,75 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-28T22:53:08Z",
+  "updated_at": "2026-12-29T04:35:17Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 61,
-    "merged": 47,
-    "pending_review": 13,
+    "total_submitted": 71,
+    "merged": 54,
+    "pending_review": 16,
     "closed_without_merging": 1,
     "changes_requested": 0,
-    "remaining_submissions": 89,
-    "remaining_merges": 53,
-    "merge_rate_pct": 77.0,
-    "unique_repositories": 37
+    "remaining_submissions": 79,
+    "remaining_merges": 46,
+    "merge_rate_pct": 76.1,
+    "unique_repositories": 43
   },
   "locked_repos": [
     "aat19-06/evalforge",
+    "blixtrade/multichain-rug-checker",
     "diasso-dev/diasso-scan",
+    "diffora-dev/diffora",
+    "doneitp1/depbisect",
     "govex-go/govex",
-    "jj-chain/jj-core",
+    "human-in-command/visum",
     "krshs90/rattle-guard",
     "mertkayacs/jevalt",
     "priyanshu-byte-coder/contributor-magnet",
+    "sruja-ai/sruja",
     "sudheervallandas/predict-then-compile",
-    "tt-a1i/archify",
-    "under-research-labs/snagline"
+    "tt-a1i/archify"
   ],
   "open_prs": [
+    {
+      "repo": "Diffora-dev/diffora",
+      "number": 127,
+      "title": "fix: keep user group named Unowned separate from Unowned drop highlight and warn in check",
+      "url": "https://github.com/Diffora-dev/diffora/pull/127",
+      "updated_at": "2026-12-29T00:05:14Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 5,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "DoneitP1/DepBisect",
+      "number": 136,
+      "title": "fix(input): report basename, line, and byte offset on invalid UTF-8 snapshots",
+      "url": "https://github.com/DoneitP1/DepBisect/pull/136",
+      "updated_at": "2026-12-28T23:04:09Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
     {
       "repo": "Krshs90/rattle-guard",
       "number": 38,
       "title": "feat(output): add RFC 4180 --format csv output (#14)",
       "url": "https://github.com/Krshs90/rattle-guard/pull/38",
-      "updated_at": "2026-12-28T05:31:24Z",
+      "updated_at": "2026-12-29T04:03:28Z",
       "mergeable": true,
-      "mergeable_state": "clean",
+      "mergeable_state": "blocked",
       "total_checks": 9,
-      "failed_checks": [],
+      "failed_checks": [
+        "Format, Lint & Example Audits"
+      ],
       "pending_checks": 0,
       "changes_requested_by": []
     },
@@ -82,19 +113,6 @@
       "changes_requested_by": []
     },
     {
-      "repo": "Under-Research-Labs/SNAGLINE",
-      "number": 1310,
-      "title": "fix(security_evaluation): reject invalid policy and scoring_engine collaborators",
-      "url": "https://github.com/Under-Research-Labs/SNAGLINE/pull/1310",
-      "updated_at": "2026-12-28T14:18:08Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 3,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
       "repo": "aat19-06/EvalForge",
       "number": 39,
       "title": "test: add cross-evaluator integration coverage (#12)",
@@ -103,6 +121,19 @@
       "mergeable": true,
       "mergeable_state": "clean",
       "total_checks": 5,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "blixtrade/multichain-rug-checker",
+      "number": 21,
+      "title": "feat(cli): support --json output with --list-chains",
+      "url": "https://github.com/blixtrade/multichain-rug-checker/pull/21",
+      "updated_at": "2026-12-29T03:02:58Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 1,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -147,16 +178,16 @@
       "changes_requested_by": []
     },
     {
-      "repo": "jj-chain/jj-core",
-      "number": 261,
-      "title": "picture/clicks.py: print usage on bad/missing args and report missing file",
-      "url": "https://github.com/jj-chain/jj-core/pull/261",
-      "updated_at": "2026-12-28T21:04:33Z",
+      "repo": "human-in-command/visum",
+      "number": 1054,
+      "title": "fix: map common Windows timezone names in m365 zoneNamed (#1052)",
+      "url": "https://github.com/human-in-command/visum/pull/1054",
+      "updated_at": "2026-12-29T04:32:38Z",
       "mergeable": true,
-      "mergeable_state": "behind",
-      "total_checks": 0,
+      "mergeable_state": "blocked",
+      "total_checks": 3,
       "failed_checks": [],
-      "pending_checks": 0,
+      "pending_checks": 1,
       "changes_requested_by": []
     },
     {
@@ -173,14 +204,27 @@
       "changes_requested_by": []
     },
     {
-      "repo": "sudheervallandas/predict-then-compile",
-      "number": 65,
-      "title": "fix(validation): report ValueError for unhashable policy fields (#64)",
-      "url": "https://github.com/sudheervallandas/predict-then-compile/pull/65",
-      "updated_at": "2026-12-28T19:32:15Z",
+      "repo": "sruja-ai/sruja",
+      "number": 1239,
+      "title": "test: cover leap days, invalid dates and time zone offsets in parseIsoDate",
+      "url": "https://github.com/sruja-ai/sruja/pull/1239",
+      "updated_at": "2026-12-29T04:34:52Z",
       "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 0,
+      "mergeable_state": "blocked",
+      "total_checks": 1,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "sudheervallandas/predict-then-compile",
+      "number": 110,
+      "title": "fix(audit-mcp): check per-project mcpServers in ~/.claude.json (#106)",
+      "url": "https://github.com/sudheervallandas/predict-then-compile/pull/110",
+      "updated_at": "2026-12-29T02:04:17Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 6,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -199,5 +243,7 @@
       "changes_requested_by": []
     }
   ],
-  "actionable_alerts": []
+  "actionable_alerts": [
+    "CI failed on [Krshs90/rattle-guard#38](https://github.com/Krshs90/rattle-guard/pull/38): Format, Lint & Example Audits"
+  ]
 }
