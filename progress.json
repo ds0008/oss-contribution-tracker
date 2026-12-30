@@ -1,25 +1,24 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-30T01:48:35Z",
+  "updated_at": "2026-12-30T09:05:04Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 71,
-    "merged": 61,
-    "pending_review": 8,
+    "merged": 62,
+    "pending_review": 7,
     "closed_without_merging": 2,
     "changes_requested": 0,
     "remaining_submissions": 79,
-    "remaining_merges": 39,
-    "merge_rate_pct": 85.9,
+    "remaining_merges": 38,
+    "merge_rate_pct": 87.3,
     "unique_repositories": 43
   },
   "locked_repos": [
     "diffora-dev/diffora",
     "doneitp1/depbisect",
-    "krshs90/rattle-guard",
     "mertkayacs/jevalt",
     "priyanshu-byte-coder/contributor-magnet",
     "tt-a1i/archify"
@@ -48,21 +47,6 @@
       "mergeable_state": "blocked",
       "total_checks": 0,
       "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "Krshs90/rattle-guard",
-      "number": 38,
-      "title": "feat(output): add RFC 4180 --format csv output (#14)",
-      "url": "https://github.com/Krshs90/rattle-guard/pull/38",
-      "updated_at": "2026-12-29T18:54:17Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 9,
-      "failed_checks": [
-        "Format, Lint & Example Audits"
-      ],
       "pending_checks": 0,
       "changes_requested_by": []
     },
@@ -132,7 +116,5 @@
       "changes_requested_by": []
     }
   ],
-  "actionable_alerts": [
-    "CI failed on [Krshs90/rattle-guard#38](https://github.com/Krshs90/rattle-guard/pull/38): Format, Lint & Example Audits"
-  ]
+  "actionable_alerts": []
 }
