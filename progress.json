@@ -1,26 +1,25 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-30T09:05:04Z",
+  "updated_at": "2026-12-30T17:14:36Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 71,
-    "merged": 62,
-    "pending_review": 7,
+    "merged": 65,
+    "pending_review": 4,
     "closed_without_merging": 2,
     "changes_requested": 0,
     "remaining_submissions": 79,
-    "remaining_merges": 38,
-    "merge_rate_pct": 87.3,
+    "remaining_merges": 35,
+    "merge_rate_pct": 91.5,
     "unique_repositories": 43
   },
   "locked_repos": [
     "diffora-dev/diffora",
     "doneitp1/depbisect",
     "mertkayacs/jevalt",
-    "priyanshu-byte-coder/contributor-magnet",
     "tt-a1i/archify"
   ],
   "open_prs": [
@@ -43,48 +42,9 @@
       "title": "fix(input): report basename, line, and byte offset on invalid UTF-8 snapshots",
       "url": "https://github.com/DoneitP1/DepBisect/pull/136",
       "updated_at": "2026-12-29T06:52:18Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
+      "mergeable": null,
+      "mergeable_state": "unknown",
       "total_checks": 0,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "Priyanshu-byte-coder/contributor-magnet",
-      "number": 36,
-      "title": "test: verify scaffold never overwrites without --force",
-      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/36",
-      "updated_at": "2026-12-28T14:33:23Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 4,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "Priyanshu-byte-coder/contributor-magnet",
-      "number": 38,
-      "title": "fix: validate audit --sample is an integer from 1 to 100",
-      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/38",
-      "updated_at": "2026-12-28T16:33:56Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 4,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
-      "repo": "Priyanshu-byte-coder/contributor-magnet",
-      "number": 39,
-      "title": "test: cover all scan.mjs detectors, negatives, and --limit",
-      "url": "https://github.com/Priyanshu-byte-coder/contributor-magnet/pull/39",
-      "updated_at": "2026-12-28T17:02:32Z",
-      "mergeable": true,
-      "mergeable_state": "unstable",
-      "total_checks": 4,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
