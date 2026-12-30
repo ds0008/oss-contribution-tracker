@@ -1,6 +1,6 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-29T20:55:36Z",
+  "updated_at": "2026-12-30T01:48:35Z",
   "targets": {
     "submissions": 150,
     "merges": 100
@@ -30,7 +30,7 @@
       "number": 127,
       "title": "fix: keep user group named Unowned separate from Unowned drop highlight and warn in check",
       "url": "https://github.com/Diffora-dev/diffora/pull/127",
-      "updated_at": "2026-12-29T00:05:14Z",
+      "updated_at": "2026-12-30T01:29:48Z",
       "mergeable": true,
       "mergeable_state": "clean",
       "total_checks": 5,
@@ -57,8 +57,8 @@
       "title": "feat(output): add RFC 4180 --format csv output (#14)",
       "url": "https://github.com/Krshs90/rattle-guard/pull/38",
       "updated_at": "2026-12-29T18:54:17Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
+      "mergeable": true,
+      "mergeable_state": "blocked",
       "total_checks": 9,
       "failed_checks": [
         "Format, Lint & Example Audits"
