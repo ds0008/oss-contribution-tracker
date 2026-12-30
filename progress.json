@@ -1,26 +1,28 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-30T17:14:36Z",
+  "updated_at": "2026-12-30T22:53:32Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 71,
-    "merged": 65,
-    "pending_review": 4,
+    "total_submitted": 79,
+    "merged": 71,
+    "pending_review": 6,
     "closed_without_merging": 2,
     "changes_requested": 0,
-    "remaining_submissions": 79,
-    "remaining_merges": 35,
-    "merge_rate_pct": 91.5,
-    "unique_repositories": 43
+    "remaining_submissions": 71,
+    "remaining_merges": 29,
+    "merge_rate_pct": 89.9,
+    "unique_repositories": 47
   },
   "locked_repos": [
     "diffora-dev/diffora",
     "doneitp1/depbisect",
+    "kardoonin/docrescue",
     "mertkayacs/jevalt",
-    "tt-a1i/archify"
+    "tt-a1i/archify",
+    "zapomatic/bitwatch"
   ],
   "open_prs": [
     {
@@ -28,10 +30,10 @@
       "number": 127,
       "title": "fix: keep user group named Unowned separate from Unowned drop highlight and warn in check",
       "url": "https://github.com/Diffora-dev/diffora/pull/127",
-      "updated_at": "2026-12-30T01:29:48Z",
+      "updated_at": "2026-12-30T17:21:10Z",
       "mergeable": true,
-      "mergeable_state": "clean",
-      "total_checks": 5,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -41,10 +43,23 @@
       "number": 136,
       "title": "fix(input): report basename, line, and byte offset on invalid UTF-8 snapshots",
       "url": "https://github.com/DoneitP1/DepBisect/pull/136",
-      "updated_at": "2026-12-29T06:52:18Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
+      "updated_at": "2026-12-30T17:21:07Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
       "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "kardoonIN/DocRescue",
+      "number": 15,
+      "title": "fix(report): count Unicode code points and use singular character label (#7)",
+      "url": "https://github.com/kardoonIN/DocRescue/pull/15",
+      "updated_at": "2026-12-30T18:47:23Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 1,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -71,6 +86,19 @@
       "mergeable": true,
       "mergeable_state": "behind",
       "total_checks": 30,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "zapomatic/bitwatch",
+      "number": 280,
+      "title": "fix(footer): reset Mempool Socket and API indicators on disconnect (#277)",
+      "url": "https://github.com/zapomatic/bitwatch/pull/280",
+      "updated_at": "2026-12-30T20:49:27Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 0,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
