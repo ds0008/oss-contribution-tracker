@@ -1,6 +1,6 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-31T11:29:36Z",
+  "updated_at": "2026-12-31T18:58:21Z",
   "targets": {
     "submissions": 150,
     "merges": 100
@@ -54,9 +54,9 @@
       "number": 113,
       "title": "fix(cli): reject ask requests missing state before loading model (#110)",
       "url": "https://github.com/mertkayacs/jevalt/pull/113",
-      "updated_at": "2026-12-31T10:42:22Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
+      "updated_at": "2026-12-31T12:24:23Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
       "total_checks": 12,
       "failed_checks": [
         "test (3.13)"
