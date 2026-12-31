@@ -1,28 +1,26 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-31T03:29:52Z",
+  "updated_at": "2026-12-31T11:29:36Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 79,
-    "merged": 71,
-    "pending_review": 6,
-    "closed_without_merging": 2,
-    "changes_requested": 0,
+    "merged": 72,
+    "pending_review": 4,
+    "closed_without_merging": 3,
+    "changes_requested": 1,
     "remaining_submissions": 71,
-    "remaining_merges": 29,
-    "merge_rate_pct": 89.9,
+    "remaining_merges": 28,
+    "merge_rate_pct": 91.1,
     "unique_repositories": 47
   },
   "locked_repos": [
     "diffora-dev/diffora",
     "doneitp1/depbisect",
-    "kardoonin/docrescue",
     "mertkayacs/jevalt",
-    "tt-a1i/archify",
-    "zapomatic/bitwatch"
+    "tt-a1i/archify"
   ],
   "open_prs": [
     {
@@ -52,30 +50,21 @@
       "changes_requested_by": []
     },
     {
-      "repo": "kardoonIN/DocRescue",
-      "number": 15,
-      "title": "fix(report): count Unicode code points and use singular character label (#7)",
-      "url": "https://github.com/kardoonIN/DocRescue/pull/15",
-      "updated_at": "2026-12-30T18:47:23Z",
-      "mergeable": true,
-      "mergeable_state": "clean",
-      "total_checks": 1,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
-    {
       "repo": "mertkayacs/jevalt",
       "number": 113,
       "title": "fix(cli): reject ask requests missing state before loading model (#110)",
       "url": "https://github.com/mertkayacs/jevalt/pull/113",
-      "updated_at": "2026-12-28T10:31:46Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 5,
-      "failed_checks": [],
+      "updated_at": "2026-12-31T10:42:22Z",
+      "mergeable": null,
+      "mergeable_state": "unknown",
+      "total_checks": 12,
+      "failed_checks": [
+        "test (3.13)"
+      ],
       "pending_checks": 0,
-      "changes_requested_by": []
+      "changes_requested_by": [
+        "mertkayacs"
+      ]
     },
     {
       "repo": "tt-a1i/archify",
@@ -89,22 +78,10 @@
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
-    },
-    {
-      "repo": "zapomatic/bitwatch",
-      "number": 280,
-      "title": "fix(footer): reset Mempool Socket and API indicators on disconnect (#277)",
-      "url": "https://github.com/zapomatic/bitwatch/pull/280",
-      "updated_at": "2026-12-31T02:37:45Z",
-      "mergeable": false,
-      "mergeable_state": "dirty",
-      "total_checks": 1,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
     }
   ],
   "actionable_alerts": [
-    "Merge conflict on [zapomatic/bitwatch#280](https://github.com/zapomatic/bitwatch/pull/280)"
+    "CI failed on [mertkayacs/jevalt#113](https://github.com/mertkayacs/jevalt/pull/113): test (3.13)",
+    "Changes requested on [mertkayacs/jevalt#113](https://github.com/mertkayacs/jevalt/pull/113) by mertkayacs"
   ]
 }
