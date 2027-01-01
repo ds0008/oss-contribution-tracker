@@ -1,38 +1,38 @@
 {
   "account": "ds0008",
-  "updated_at": "2027-01-01T15:59:24Z",
+  "updated_at": "2027-01-01T22:07:30Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 83,
-    "merged": 77,
+    "total_submitted": 93,
+    "merged": 87,
     "pending_review": 3,
     "closed_without_merging": 3,
     "changes_requested": 1,
-    "remaining_submissions": 67,
-    "remaining_merges": 23,
-    "merge_rate_pct": 92.8,
-    "unique_repositories": 49
+    "remaining_submissions": 57,
+    "remaining_merges": 13,
+    "merge_rate_pct": 93.5,
+    "unique_repositories": 51
   },
   "locked_repos": [
-    "diasso-dev/diasso-scan",
+    "leobernazzoli/co-op",
     "mertkayacs/jevalt",
     "tt-a1i/archify"
   ],
   "open_prs": [
     {
-      "repo": "diasso-dev/diasso-scan",
-      "number": 191,
-      "title": "feat: add Simli SDK and direct API detection (#189)",
-      "url": "https://github.com/diasso-dev/diasso-scan/pull/191",
-      "updated_at": "2027-01-01T14:53:33Z",
-      "mergeable": true,
-      "mergeable_state": "clean",
-      "total_checks": 4,
+      "repo": "LeoBernazzoli/co-op",
+      "number": 988,
+      "title": "fix(plan): recognize @path and path(line,column) mentions (#978)",
+      "url": "https://github.com/LeoBernazzoli/co-op/pull/988",
+      "updated_at": "2027-01-01T22:02:31Z",
+      "mergeable": null,
+      "mergeable_state": "unknown",
+      "total_checks": 18,
       "failed_checks": [],
-      "pending_checks": 0,
+      "pending_checks": 1,
       "changes_requested_by": []
     },
     {
