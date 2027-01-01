@@ -1,41 +1,27 @@
 {
   "account": "ds0008",
-  "updated_at": "2026-12-31T18:58:21Z",
+  "updated_at": "2027-01-01T00:15:56Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 79,
-    "merged": 72,
-    "pending_review": 4,
+    "merged": 73,
+    "pending_review": 3,
     "closed_without_merging": 3,
     "changes_requested": 1,
     "remaining_submissions": 71,
-    "remaining_merges": 28,
-    "merge_rate_pct": 91.1,
+    "remaining_merges": 27,
+    "merge_rate_pct": 92.4,
     "unique_repositories": 47
   },
   "locked_repos": [
-    "diffora-dev/diffora",
     "doneitp1/depbisect",
     "mertkayacs/jevalt",
     "tt-a1i/archify"
   ],
   "open_prs": [
-    {
-      "repo": "Diffora-dev/diffora",
-      "number": 127,
-      "title": "fix: keep user group named Unowned separate from Unowned drop highlight and warn in check",
-      "url": "https://github.com/Diffora-dev/diffora/pull/127",
-      "updated_at": "2026-12-30T17:21:10Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 0,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
-    },
     {
       "repo": "DoneitP1/DepBisect",
       "number": 136,
