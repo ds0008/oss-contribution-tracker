@@ -1,36 +1,36 @@
 {
   "account": "ds0008",
-  "updated_at": "2027-01-01T00:15:56Z",
+  "updated_at": "2027-01-01T15:59:24Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 79,
-    "merged": 73,
+    "total_submitted": 83,
+    "merged": 77,
     "pending_review": 3,
     "closed_without_merging": 3,
     "changes_requested": 1,
-    "remaining_submissions": 71,
-    "remaining_merges": 27,
-    "merge_rate_pct": 92.4,
-    "unique_repositories": 47
+    "remaining_submissions": 67,
+    "remaining_merges": 23,
+    "merge_rate_pct": 92.8,
+    "unique_repositories": 49
   },
   "locked_repos": [
-    "doneitp1/depbisect",
+    "diasso-dev/diasso-scan",
     "mertkayacs/jevalt",
     "tt-a1i/archify"
   ],
   "open_prs": [
     {
-      "repo": "DoneitP1/DepBisect",
-      "number": 136,
-      "title": "fix(input): report basename, line, and byte offset on invalid UTF-8 snapshots",
-      "url": "https://github.com/DoneitP1/DepBisect/pull/136",
-      "updated_at": "2026-12-30T17:21:07Z",
+      "repo": "diasso-dev/diasso-scan",
+      "number": 191,
+      "title": "feat: add Simli SDK and direct API detection (#189)",
+      "url": "https://github.com/diasso-dev/diasso-scan/pull/191",
+      "updated_at": "2027-01-01T14:53:33Z",
       "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 0,
+      "mergeable_state": "clean",
+      "total_checks": 4,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -40,13 +40,11 @@
       "number": 113,
       "title": "fix(cli): reject ask requests missing state before loading model (#110)",
       "url": "https://github.com/mertkayacs/jevalt/pull/113",
-      "updated_at": "2026-12-31T12:24:23Z",
+      "updated_at": "2027-01-01T14:49:02Z",
       "mergeable": true,
       "mergeable_state": "blocked",
-      "total_checks": 12,
-      "failed_checks": [
-        "test (3.13)"
-      ],
+      "total_checks": 2,
+      "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": [
         "mertkayacs"
@@ -67,7 +65,6 @@
     }
   ],
   "actionable_alerts": [
-    "CI failed on [mertkayacs/jevalt#113](https://github.com/mertkayacs/jevalt/pull/113): test (3.13)",
     "Changes requested on [mertkayacs/jevalt#113](https://github.com/mertkayacs/jevalt/pull/113) by mertkayacs"
   ]
 }
