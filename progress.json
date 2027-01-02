@@ -1,52 +1,37 @@
 {
   "account": "ds0008",
-  "updated_at": "2027-01-02T09:59:14Z",
+  "updated_at": "2027-01-02T16:51:52Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
     "total_submitted": 106,
-    "merged": 97,
-    "pending_review": 6,
+    "merged": 99,
+    "pending_review": 4,
     "closed_without_merging": 3,
     "changes_requested": 1,
     "remaining_submissions": 44,
-    "remaining_merges": 3,
-    "merge_rate_pct": 91.5,
+    "remaining_merges": 1,
+    "merge_rate_pct": 93.4,
     "unique_repositories": 57
   },
   "locked_repos": [
     "chhayankjain/agentprobe-toolkit",
-    "ericjunior1/savewise-statement-importer",
     "jordanrburger/session-bridge",
     "mertkayacs/jevalt",
-    "srpadmanabhuni/agentest",
     "tt-a1i/archify"
   ],
   "open_prs": [
-    {
-      "repo": "EricJunior1/savewise-statement-importer",
-      "number": 174,
-      "title": "Validate dateFormat before processing recognized wallet layouts (#166)",
-      "url": "https://github.com/EricJunior1/savewise-statement-importer/pull/174",
-      "updated_at": "2027-01-02T09:58:20Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 7,
-      "failed_checks": [],
-      "pending_checks": 1,
-      "changes_requested_by": []
-    },
     {
       "repo": "chhayankjain/agentprobe-toolkit",
       "number": 362,
       "title": "Sweep: report OpenAI custom tools instead of saying no tools were bound (#352)",
       "url": "https://github.com/chhayankjain/agentprobe-toolkit/pull/362",
-      "updated_at": "2027-01-02T08:47:44Z",
+      "updated_at": "2027-01-02T14:56:14Z",
       "mergeable": true,
       "mergeable_state": "blocked",
-      "total_checks": 1,
+      "total_checks": 16,
       "failed_checks": [],
       "pending_checks": 0,
       "changes_requested_by": []
@@ -78,19 +63,6 @@
       "changes_requested_by": [
         "mertkayacs"
       ]
-    },
-    {
-      "repo": "srpadmanabhuni/agentest",
-      "number": 1968,
-      "title": "Tests: cover NT-068 returning n/a when agentest.final_state is missing (#1965)",
-      "url": "https://github.com/srpadmanabhuni/agentest/pull/1968",
-      "updated_at": "2027-01-02T05:15:59Z",
-      "mergeable": true,
-      "mergeable_state": "blocked",
-      "total_checks": 8,
-      "failed_checks": [],
-      "pending_checks": 0,
-      "changes_requested_by": []
     },
     {
       "repo": "tt-a1i/archify",
