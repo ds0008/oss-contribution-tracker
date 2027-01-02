@@ -1,38 +1,66 @@
 {
   "account": "ds0008",
-  "updated_at": "2027-01-01T22:07:30Z",
+  "updated_at": "2027-01-02T02:50:47Z",
   "targets": {
     "submissions": 150,
     "merges": 100
   },
   "metrics": {
-    "total_submitted": 93,
-    "merged": 87,
-    "pending_review": 3,
+    "total_submitted": 99,
+    "merged": 91,
+    "pending_review": 5,
     "closed_without_merging": 3,
     "changes_requested": 1,
-    "remaining_submissions": 57,
-    "remaining_merges": 13,
-    "merge_rate_pct": 93.5,
-    "unique_repositories": 51
+    "remaining_submissions": 51,
+    "remaining_merges": 9,
+    "merge_rate_pct": 91.9,
+    "unique_repositories": 54
   },
   "locked_repos": [
-    "leobernazzoli/co-op",
+    "chhayankjain/agentprobe-toolkit",
+    "ericjunior1/savewise-statement-importer",
+    "jordanrburger/session-bridge",
     "mertkayacs/jevalt",
     "tt-a1i/archify"
   ],
   "open_prs": [
     {
-      "repo": "LeoBernazzoli/co-op",
-      "number": 988,
-      "title": "fix(plan): recognize @path and path(line,column) mentions (#978)",
-      "url": "https://github.com/LeoBernazzoli/co-op/pull/988",
-      "updated_at": "2027-01-01T22:02:31Z",
-      "mergeable": null,
-      "mergeable_state": "unknown",
-      "total_checks": 18,
+      "repo": "EricJunior1/savewise-statement-importer",
+      "number": 172,
+      "title": "Avoid treating Memory as the Memo column (#167)",
+      "url": "https://github.com/EricJunior1/savewise-statement-importer/pull/172",
+      "updated_at": "2027-01-02T02:04:18Z",
+      "mergeable": true,
+      "mergeable_state": "clean",
+      "total_checks": 7,
+      "failed_checks": [],
+      "pending_checks": 0,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "chhayankjain/agentprobe-toolkit",
+      "number": 362,
+      "title": "Sweep: report OpenAI custom tools instead of saying no tools were bound (#352)",
+      "url": "https://github.com/chhayankjain/agentprobe-toolkit/pull/362",
+      "updated_at": "2027-01-02T02:48:26Z",
+      "mergeable": true,
+      "mergeable_state": "blocked",
+      "total_checks": 1,
       "failed_checks": [],
       "pending_checks": 1,
+      "changes_requested_by": []
+    },
+    {
+      "repo": "jordanrburger/session-bridge",
+      "number": 119,
+      "title": "fix(ledger): reject blank message body in send_message (#105)",
+      "url": "https://github.com/jordanrburger/session-bridge/pull/119",
+      "updated_at": "2027-01-02T01:47:58Z",
+      "mergeable": true,
+      "mergeable_state": "unstable",
+      "total_checks": 0,
+      "failed_checks": [],
+      "pending_checks": 0,
       "changes_requested_by": []
     },
     {
